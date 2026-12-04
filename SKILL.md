@@ -1,6 +1,6 @@
 ---
 name: gracker-writing
-description: 按 Gracker 的工程师口吻写作、审阅和润色技术文章，也用于恢复旧稿作者声音、检查社交稿的表达与 AI 味。
+description: 按 Gracker 的工程师口吻写作、审阅和润色技术文章，也用于恢复旧稿作者声音、检查社交稿的表达与 AI 味，以及撰写和审阅中文访谈、听证和会议报道。
 ---
 # Gracker Writing
 
@@ -16,6 +16,7 @@ description: 按 Gracker 的工程师口吻写作、审阅和润色技术文章�
 | 润色、精修、去 AI 味 | 先确认原文含义，再修具体问题；不默认重构全文 | [改稿范围](references/refinement-mode.md)、[局部表达诊断](references/less-ai-tone.md) |
 | 找回旧稿口吻、修复前序改写 | 对照可信原稿，恢复有依据的损失，同时保留已确认的纠错 | [作者声音](references/author-voice.md)、[改稿范围](references/refinement-mode.md) |
 | review、只给意见 | 指出位置、问题和影响；没有改稿授权时不直接改正文 | [质量复核](references/quality-gate.md) |
+| 按访谈、听证、会议材料写报道或审稿 | 把现场发生的事讲给没看过材料的人，逐处核对有争议的转述 | [报道与问答](references/reporting.md) |
 | 社交稿、调研转长文 | 按读者目的选择材料与推进顺序，依体裁决定筛选、解释或保留清单 | [社交表达](references/social-output-gate.md)、[调研长文](references/research-social-longform.md) |
 
 不要为了执行本 skill 把每份 reference 都加载一遍。短文可能只需要主文件；需要细则时再读对应文件。
